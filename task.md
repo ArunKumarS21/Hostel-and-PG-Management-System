@@ -1,0 +1,50 @@
+# Tasks
+
+- `[x]` Environment Setup & Scaffolding
+  - `[x]` Configure `.env` with backend port, MongoDB URI, and JWT secret
+  - `[x]` Scaffold `server` directory and install Express + Mongoose dependencies
+  - `[x]` Scaffold `client` directory using Vite (React + Tailwind)
+- `[x]` Backend Database & Models
+  - `[x]` Set up database connection in `server/config/db.js`
+  - `[x]` Create `User` Mongoose schema
+  - `[x]` Create `Room` Mongoose schema
+  - `[x]` Create `Tenant` Mongoose schema
+  - `[x]` Create `Payment` Mongoose schema
+  - `[x]` Create `Complaint` Mongoose schema
+  - `[x]` Create `Notice` Mongoose schema
+  - `[x]` Create `Visitor` Mongoose schema
+- `[x]` Backend Authentication & Middleware
+  - `[x]` Write JWT helper and verification middleware (`authMiddleware.js`)
+  - `[x]` Create Register, Login, and Forgot-Password controllers & routes
+  - `[x]` Verify basic auth endpoints
+- `[x]` Backend Core APIs (CRUD)
+  - `[x]` Rooms router and controller
+  - `[x]` Tenants router and controller (assigning tenants, room counts updates)
+  - `[x]` Payments router and controller (rent generation, status updates)
+  - `[x]` Complaints router and controller
+  - `[x]` Notices router and controller
+  - `[x]` Visitors router and controller
+  - `[x]` Setup main `server.js` and global error handling
+- `[x]` Frontend Scaffolding & Setup
+  - `[x]` Configure Tailwind CSS in client app
+  - `[x]` Create Axios base API instance with JWT bearer token interceptor
+  - `[x]` Build `AuthContext` to store user session & login/logout methods
+  - `[x]` Set up React Router and protected route routes
+  - `[x]` Design premium base Layouts (Admin with sidebar, Tenant with navbar)
+- `[x]` Frontend Pages & Dashboards
+  - `[x]` Login, Register & Forgot Password pages
+  - `[x]` Admin Dashboard (analytics, rooms counts, recent complaints)
+  - `[x]` Admin Rooms (vacant/occupied grid/list view, add/edit room modals)
+  - `[x]` Admin Tenants (occupant details, room reassignment, vacate action)
+  - `[x]` Admin Payments (rent invoice generator, pay records, status logs)
+  - `[x]` Admin Complaints (status update drop-down, filters)
+  - `[x]` Admin Notices (add notice form, history list)
+  - `[x]` Admin Visitors (check-in/check-out visitor forms, log list)
+  - `[x]` Tenant Dashboard (room status, roommate list, active notices)
+  - `[x]` Tenant Payments (individual bills, history)
+  - `[x]` Tenant Complaints (new ticket form, past request logs)
+  - `[x]` Tenant Notices (clean list interface)
+- `[x]` Final Verification & Documentation
+  - `[x]` Run end-to-end user scenarios
+  - `[x]` Write complete README with instructions
+  - `[x]` Write walkthrough.md with validation summaries
